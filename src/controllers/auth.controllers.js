@@ -32,7 +32,7 @@ const userLogin = async (req, res) => {
                 username: identifier
             },
             {
-                email: identifier
+                email: identifier 
             }
         ],
     });

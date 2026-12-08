@@ -14,7 +14,7 @@ app.use(express.json())
 // app.use(multer());
 app.use(cors({
     // fontend deployed base url
-    origin: "https://frontend-of-job-portal.vercel.app",
+    origin: "https://jf-ra.vercel.app",
     credentials: true
 }
 ));
